@@ -10,7 +10,7 @@ There are 3 ways to submit a suggestion:
 We generally prefer discussions be done on Github [discussions](https://github.com/IntegralsGetYouArea/Area-Hangout-Zone-Public/discussions) but we understand not everyone wants to make a Github account and provide this as an option.
 
 ## What now?
-Now you've submitted a suggestion, both the community and staff which includes developers, will begin discussing your feature. Expect your feature to be re-iterating upon. If you wish to have a say in how this is shaped, you need to participate in the discussion actively in order to help clarify your suggestion or re-iterate upon it.
+Now you've submitted a suggestion, both the community and staff which includes developers, will begin discussing your feature. Expect your feature to be re-iterated upon. If you wish to have a say in how this is shaped, you need to participate in the discussion actively in order to help clarify your suggestion or re-iterate upon it.
 
 ## Acceptance or rejection reasons
 Your suggestion may be rejected if either:
