@@ -5,8 +5,9 @@ The goal of this Wiki page is to hopefully best describe how suggestions work.
 There are 3 ways to submit a suggestion:
  - Through Github [discussions](https://github.com/IntegralsGetYouArea/Area-Hangout-Zone-Public/discussions)
  - Through [#suggestions]() on the Discord server
+ - Through Github [issues](https://github.com/IntegralsGetYouArea/Area-Hangout-Zone-Public/issues)
 
-We generally prefer discussions be done on Github [discussions](https://github.com/IntegralsGetYouArea/Area-Hangout-Zone-Public/discussions) but we understand not everyone is a developer and provide Discord as a valid option.
+We generally prefer discussions be done on Github [discussions](https://github.com/IntegralsGetYouArea/Area-Hangout-Zone-Public/discussions) but we understand not everyone wants to make a Github account and provide this as an option.
 
 ## What now?
 Now you've submitted a suggestion, both the community and staff which includes developers, will begin discussing your feature. Expect your feature to be re-iterating upon. If you wish to have a say in how this is shaped, you need to participate in the discussion actively in order to help clarify your suggestion or re-iterate upon it.
